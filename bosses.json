@@ -1,0 +1,367 @@
+{
+  "bosses": [
+    {
+      "name": "邪蒼鎧デルメゼⅠ",
+      "attack": 1180,
+      "actions": [
+        {
+          "name": "通常攻撃",
+          "kind": "physical",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            0.7
+          ]
+        },
+        {
+          "name": "ファントムボール",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 635,
+          "maxDamage": 665
+        },
+        {
+          "name": "絶対零度",
+          "kind": "breath",
+          "element": "氷",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1535,
+          "maxDamage": 1565
+        },
+        {
+          "name": "ダークネスブレス",
+          "kind": "breath",
+          "element": "闇",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1515,
+          "maxDamage": 1545
+        },
+        {
+          "name": "コバルトウェーブ",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 920,
+          "maxDamage": 980
+        },
+        {
+          "name": "分散する災禍",
+          "kind": "disaster",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 735,
+          "maxDamage": 765
+        },
+        {
+          "name": "レプラコーンコード",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 885,
+          "maxDamage": 915
+        },
+        {
+          "name": "ジャッジメントブルー",
+          "kind": "judgment",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 325,
+          "maxDamage": 375
+        }
+      ]
+    },
+    {
+      "name": "邪蒼鎧デルメゼⅡ",
+      "attack": 1230,
+      "actions": [
+        {
+          "name": "通常攻撃",
+          "kind": "physical",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            0.7
+          ]
+        },
+        {
+          "name": "ファントムボール",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 660,
+          "maxDamage": 690
+        },
+        {
+          "name": "絶対零度",
+          "kind": "breath",
+          "element": "氷",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1635,
+          "maxDamage": 1665
+        },
+        {
+          "name": "ダークネスブレス",
+          "kind": "breath",
+          "element": "闇",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1615,
+          "maxDamage": 1645
+        },
+        {
+          "name": "コバルトウェーブ",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 970,
+          "maxDamage": 1030
+        },
+        {
+          "name": "分散する災禍",
+          "kind": "disaster",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 985,
+          "maxDamage": 1015
+        },
+        {
+          "name": "レプラコーンコード",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 935,
+          "maxDamage": 965
+        },
+        {
+          "name": "ジャッジメントブルー",
+          "kind": "judgment",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 350,
+          "maxDamage": 400
+        }
+      ]
+    },
+    {
+      "name": "邪蒼鎧デルメゼⅢ",
+      "attack": 1410,
+      "actions": [
+        {
+          "name": "通常攻撃",
+          "kind": "physical",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            0.7
+          ]
+        },
+        {
+          "name": "ファントムボール",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 695,
+          "maxDamage": 725
+        },
+        {
+          "name": "絶対零度",
+          "kind": "breath",
+          "element": "氷",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1735,
+          "maxDamage": 1765
+        },
+        {
+          "name": "ダークネスブレス",
+          "kind": "breath",
+          "element": "闇",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1715,
+          "maxDamage": 1745
+        },
+        {
+          "name": "コバルトウェーブ",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1070,
+          "maxDamage": 1130
+        },
+        {
+          "name": "分散する災禍",
+          "kind": "disaster",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 1185,
+          "maxDamage": 1215
+        },
+        {
+          "name": "レプラコーンコード",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1015,
+          "maxDamage": 1045
+        },
+        {
+          "name": "ジャッジメントブルー",
+          "kind": "judgment",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 400,
+          "maxDamage": 450
+        }
+      ]
+    },
+    {
+      "name": "邪蒼鎧デルメゼⅣ",
+      "attack": 1660,
+      "actions": [
+        {
+          "name": "通常攻撃",
+          "kind": "physical",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            0.7
+          ]
+        },
+        {
+          "name": "ファントムボール",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 825,
+          "maxDamage": 855
+        },
+        {
+          "name": "絶対零度",
+          "kind": "breath",
+          "element": "氷",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 2035,
+          "maxDamage": 2065
+        },
+        {
+          "name": "ダークネスブレス",
+          "kind": "breath",
+          "element": "闇",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1965,
+          "maxDamage": 1995
+        },
+        {
+          "name": "コバルトウェーブ",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1420,
+          "maxDamage": 1480
+        },
+        {
+          "name": "分散する災禍",
+          "kind": "disaster",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 1435,
+          "maxDamage": 1465
+        },
+        {
+          "name": "レプラコーンコード",
+          "kind": "fixed",
+          "element": "無属性",
+          "multipliers": [
+            1
+          ],
+          "minDamage": 1235,
+          "maxDamage": 1265
+        },
+        {
+          "name": "ジャッジメントブルー",
+          "kind": "judgment",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 400,
+          "maxDamage": 450
+        },
+        {
+          "name": "ダブルジャッジメント",
+          "kind": "judgment",
+          "element": "無属性",
+          "multipliers": [
+            1,
+            1
+          ],
+          "minDamage": 600,
+          "maxDamage": 640
+        }
+      ]
+    }
+  ]
+}
